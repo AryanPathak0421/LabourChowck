@@ -13,8 +13,6 @@ out/
 .cache/
 
 # Environment variables & secrets
-.env
-.env.*
 !.env.example
 !.env.production
 backend-labourchouck/src/config/labourchowck.json
@@ -32,7 +30,6 @@ pnpm-debug.log*
 # Editor & OS files
 .DS_Store
 Thumbs.db
-.vscode/
 !.vscode/extensions.json
 .idea/
 *.suo
@@ -47,3 +44,4 @@ branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 
+config.bat
